@@ -6,20 +6,23 @@
     <description>Updates voor Zoomer</description>
     <language>nl</language>
     <item>
-      <title>Zoomer 1.0</title>
-      <pubDate>Sat, 19 Dec 2026 14:14:59 +0100</pubDate>
-      <sparkle:version>1</sparkle:version>
-      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <title>Zoomer 1.1</title>
+      <pubDate>Tue, 22 Dec 2026 11:52:09 +0100</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h2>Zoomer 1.0</h2>
+      <description><![CDATA[<h2>Zoomer 1.1</h2>
 <ul>
-<li>Neem je scherm, één venster of een gebied op, met microfoon, het geluid van je Mac en je camera.</li>
-<li>Automatisch inzoomen waar je klikt, een vloeiende cursor en een mooie achtergrond.</li>
-<li>Knippen, versnellen, ondertitels en een teleprompter die alleen jij ziet.</li>
-<li>Exporteer als MP4 of GIF, ook verticaal (9:16) en vierkant.</li>
+<li>Je kunt nu zo vaak exporteren als je wilt zonder het project opnieuw te openen.</li>
+<li>Kleuren in je video zijn gelijk aan die op je scherm, ook bij projecten uit versie 1.0.</li>
+<li>Sluit je Zoomer af tijdens een opname, dan wordt die eerst bewaard. Weggooien vraagt om bevestiging.</li>
+<li>Korte tikken op je trackpad tellen mee voor het automatisch inzoomen.</li>
+<li>De tijdlijn kun je uitrekken, om ook lange opnames precies te knippen.</li>
+<li>Een andere achtergrondafbeelding kiezen werkt weer goed, en elk project houdt zijn eigen cursorvormen.</li>
+<li>De app die je opneemt krijgt meteen weer de aandacht als de opname begint.</li>
 </ul>
 ]]></description>
-      <enclosure url="https://raw.githubusercontent.com/Dennis1584/Zoomer/main/Zoomer-1.0.zip" length="2471591" type="application/octet-stream" sparkle:edSignature="d56sqK2BY/d8XjJs+05grJjXzqTFsz94A9L+eLXnqwTf35J168I4AmRFg+NKTvVlYl9otTnv8ELHlu3fCip6AQ=="/>
+      <enclosure url="https://raw.githubusercontent.com/Dennis1584/Zoomer/main/Zoomer-1.1.zip" length="2537754" type="application/octet-stream" sparkle:edSignature="Haxo6A7nCyxfKMFBASXtZ8/tDgdFIlaMd4zktz3+7A9VGMC6lbw7XGNjPDcD7BbjUaZlghxWXh2ZhlFdsjz3Bg=="/>
     </item>
   </channel>
 </rss>
